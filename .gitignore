@@ -1,0 +1,35 @@
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+.vscode/
+.metadata/
+
+# Build artifacts
+build/
+Debug/
+Release/
+target/
+*.o
+*.elf
+*.hex
+*.bin
+
+# Frontend
+node_modules/
+.next/
+dist/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+
+# Python
+__pycache__/
+.venv/ 
